@@ -79,16 +79,17 @@ flowchart TD
     R --> S([End / Enter Another URL])
 ```
 8. Project Screenshots
-The following sections are reserved for screenshots of the main parts of the project. Add the images to the `screenshots` folder using the filenames shown below.
-Screenshot 1: Algorithm Code
-This screenshot shows the Machine Learning algorithm, including dataset loading, feature extraction, model training, testing, and evaluation.
-![Algorithm Code](screenshots/algorithm-code.png)
-Screenshot 2: Trained Model Code
-This screenshot shows the code responsible for saving the trained Machine Learning model and vectorizer using Joblib.
-![Model Code](screenshots/model-code.png)
+
+ 1: Training
+
+![Train Code](screenshots/Train.png)
+ 2: Testing
+
+![Test Code](screenshots/Test.png)
 Screenshot 3: Final Program
-This screenshot demonstrates the final URL Classification System running in the terminal, including URL input and the predicted category.
-![Final Program](screenshots/final-program.png)
+
+![Final Program](screenshots/Program.png)
+
 9. Project Structure
 ```text
 URL_Classification_Project/
@@ -123,6 +124,7 @@ python url_predictor.py
 Enter a URL when prompted.
 The program will display the predicted category and confidence score.
 Type `exit` to close the program.
+
 11. Features
 Automatic URL classification.
 Supports nine website categories.
@@ -131,11 +133,13 @@ Machine Learning-based predictions.
 Displays prediction confidence.
 Reuses a previously trained model.
 Interactive command-line interface.
+
 12. Limitations
 Classification depends on patterns learned from the training dataset.
 The system may misclassify unfamiliar or unusual URLs.
 Basic URL validation does not verify whether a website is actually accessible.
 Prediction confidence does not guarantee that a classification is correct.
+
 13. Future Improvements
 Increase the size and diversity of the dataset.
 Improve classification accuracy.
@@ -143,13 +147,12 @@ Experiment with other Machine Learning algorithms.
 Develop a graphical user interface.
 Add more website categories.
 Improve URL validation and feature extraction.
-14. Conclusion
-The URL Classification System demonstrates how Supervised Machine Learning can be used to automatically categorize website URLs.
-By combining CountVectorizer and Logistic Regression, the project transforms URL text into numerical features and uses a trained model to predict website categories.
-The project also demonstrates model training, testing, evaluation, model saving, and practical implementation through a Python-based prediction program.
+
+15. Conclusion:
+The URL Classification System demonstrates how Supervised Machine Learning can be used to automatically categorize website URLs. By combining CountVectorizer and Logistic Regression, the project transforms URL text into numerical features and uses a trained model to predict website categories.The project also demonstrates model training, testing, evaluation, model saving, and practical implementation through a Python-based prediction program.
 ---
 Project: URL Classification System Using Machine Learning  
 Language: Python  
-Algorithm: Logistic Regression  
-Feature Extraction: CountVectorizer  
+Algorithm: Multinomial Logistic Regression  
+Feature Extraction: CountVectorizer( Bag of words) 
 Model Storage: Joblib
