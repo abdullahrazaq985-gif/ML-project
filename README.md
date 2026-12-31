@@ -101,8 +101,8 @@ URL_Classification_Project/
 ├── README.md
 │
 └── screenshots/
-    ├── algorithm-code.png
-    ├── model-code.png
+    ├── Train-code.png
+    ├── Test-result.png
     └── final-program.png
 ```
 10. How to Run the Project
