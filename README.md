@@ -82,13 +82,13 @@ flowchart TD
 
  1: Training
 
-![Train Code](screenshots/Train.png)
+![Train Code](screenshots/Train.PNG)
  2: Testing
 
-![Test Code](screenshots/Test.png)
+![Test Code](screenshots/Test.PNG)
 Screenshot 3: Final Program
 
-![Final Program](screenshots/Program.png)
+![Final Program](screenshots/Program.PNG)
 
 9. Project Structure
 ```text
