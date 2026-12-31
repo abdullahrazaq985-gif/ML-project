@@ -1,18 +1,18 @@
 URL Classification System Using Machine Learning
-1. Project Overview
+1. Project Overview:
 The URL Classification System is a Machine Learning project that automatically classifies website URLs into predefined categories. It uses Supervised Machine Learning to analyze URL text and predict the category to which a URL belongs.
 The system uses CountVectorizer for feature extraction and Logistic Regression for classification. A trained model is saved using Joblib and loaded by a separate Python program to make predictions.
-2. Problem Statement
+2. Problem Statement:
 The internet contains a large number of websites belonging to different categories. Manually identifying and organizing these websites can be time-consuming.
 This project aims to automate URL categorization by developing a Machine Learning model that can predict the category of a website based on its URL.
-3. Project Objectives
+3. Project Objectives:
 Develop a URL classification system using Machine Learning.
 Train a model using a labelled URL dataset.
 Classify URLs into predefined categories.
 Evaluate the model's performance.
 Save and reuse the trained model.
 Provide an interactive program for URL classification.
-4. Technologies and Tools
+4. Technologies and Tools:
 Tool / Library	Purpose
 Python	Main programming language
 Pandas	Dataset handling
@@ -21,7 +21,7 @@ CountVectorizer	Text feature extraction
 Logistic Regression	URL classification
 Joblib	Saving and loading the trained model
 Google Colab / Jupyter Notebook	Model development and training
-5. Dataset
+5. Dataset:
 The project uses a labelled CSV dataset containing two main columns:
 URL: The website address provided as input.
 Category: The predefined category assigned to that URL.
@@ -37,7 +37,7 @@ News and Media
 Other
 Social Media
 Technology
-6. Machine Learning Algorithm
+6. Machine Learning Algorithm:
 The project uses Logistic Regression, a supervised Machine Learning algorithm, to perform multiclass classification.
 Feature Extraction: CountVectorizer
 CountVectorizer converts URL text into numerical features by identifying tokens and counting their occurrences. This allows the Machine Learning model to process URL text.
@@ -54,7 +54,7 @@ Accuracy
 Precision
 Recall
 F1-Score
-7. Project Workflow Diagram
+7. Project Workflow Diagram:
 The following diagram illustrates the complete workflow of the project, from dataset preparation to URL prediction.
 ```mermaid
 flowchart TD
